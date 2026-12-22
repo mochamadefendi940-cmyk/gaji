@@ -91,7 +91,7 @@
     <div class="kartu" id="hasil" hidden>
       <h2 id="total"></h2>
       <textarea id="pesan" oninput="setLink()"></textarea>
-      <a id="manual" class="btn" target="_blank">Kirim lewat WhatsApp Web</a>
+      <a id="manual" class="btn" target="_blank">Kirim ke WhatsApp</a>
     </div>
   </div>
 </main>
@@ -289,7 +289,7 @@ function buat() {
 function setLink() {
   let n = profil.nomor.replace(/\D/g, '');
   if (n.startsWith('0')) n = '62' + n.slice(1);
-  $('manual').href = 'https://web.whatsapp.com/send?phone=' + n + '&text=' + encodeURIComponent($('pesan').value);
+  $('manual').href = 'https://wa.me/' + n + '?text=' + encodeURIComponent($('pesan').value);
 }
 
 TIPE.forEach(t => $('k_tipe').add(new Option(t)));

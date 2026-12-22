@@ -1,5 +1,5 @@
 // Ganti dengan URL Web App Apps Script (berakhiran /exec)
-const API_URL = 'TEMPEL_URL_APPS_SCRIPT_DI_SINI';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzMVIRknHVOiwbhX-ixsuJ-W_ZvDZRO-urEyOsWvioqmF0LlLCeFt_wQD9m40sP2ucY/exec';
 
 // Pengganti google.script.run supaya kode lama tetap jalan di Vercel
 function kirim(fn, args, ok, gagal) {

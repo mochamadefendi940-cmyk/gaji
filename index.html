@@ -260,7 +260,7 @@ function fieldTanggal(label, nilai) {
 function tambahPeriode() {
   const kotak = buat_el('div'), judul = buat_el('label', 'Periode ke'), ke = buat_el('select');
   KE.forEach(k => ke.add(new Option(k, k)));
-  ke.value = saran.ke; judul.append(ke);
+  ke.value = KE[$('periode').children.length] || KE[KE.length - 1]; judul.append(ke);
   const awal = !$('periode').children.length;
   const [l1, mulai] = fieldTanggal('Tanggal mulai', awal ? saran.mulai : '');
   const [l2, selesai] = fieldTanggal('Tanggal selesai', awal ? saran.selesai : '');
